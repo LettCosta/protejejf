@@ -21,7 +21,7 @@ export default function ConsultaStatus() {
             <div className="space-y-4">
                 <input
                 type="text"
-                placeholder="Ex: #12345ABC"
+                placeholder="Ex: 1234-ABC"
                 className="w-full p-3 border-2 border-gray-200 placeholder:text-zinc-400 text-black rounded-lg focus:border-blue-500 outline-none transition-all"
                 onChange={(e) => setProtocolo(e.target.value)}
                 />

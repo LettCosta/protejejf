@@ -32,7 +32,7 @@ export default function RegistrarDenuncia() {
   };
 
   const gerarProtocolo = () => {
-    return `DN-${Math.floor(100000 + Math.random() * 900000)}`;
+    return `1234-ABC`;
   };
 
   const handleEnviarDenuncia = () => {
